@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.visionrc.autonav.app-debug-38:/xml_data_extraction_rules.xml.flat",
+        "source": "com.visionrc.autonav.app-main-40:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.visionrc.autonav.app-debug-38:/layout_activity_main.xml.flat",
+        "source": "com.visionrc.autonav.app-main-40:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.visionrc.autonav.app-debug-38:/xml_backup_rules.xml.flat",
+        "source": "com.visionrc.autonav.app-main-40:/xml/backup_rules.xml"
+    }
+]

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="cyan_accent">#FF00E6FF</color>
+    <color name="dark_bg">#FF121212</color>
+    <color name="green_neon">#FF00E676</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">Vision RC AutoNav</string>
+    <style name="Theme.VisionRCAutoNav" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/cyan_accent</item>
+        <item name="android:statusBarColor">@color/black</item>
+    </style>
+</resources>

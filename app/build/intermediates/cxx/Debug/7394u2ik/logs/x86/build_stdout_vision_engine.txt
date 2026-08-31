@@ -1,0 +1,2 @@
+ninja: Entering directory `C:\Users\Guaro3D\Documents\GitHub\BluetoothCarVisualController\app\.cxx\Debug\7394u2ik\x86'
+ninja: no work to do.

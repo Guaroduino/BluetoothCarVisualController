@@ -1,0 +1,24 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color cyan_accent
+color dark_bg
+color green_neon
+color white
+id btnClearTrajectory
+id btnColorTarget
+id btnModeCalibrate
+id btnModeTopDown
+id statusCard
+id topBarCard
+id trajectoryOverlay
+id tvNativeEngineStatus
+id tvTelemetryTitle
+id tvTrackingCoords
+id tvTrajectoryPoints
+id viewFinder
+layout activity_main
+string app_name
+style Theme.VisionRCAutoNav
+xml backup_rules
+xml data_extraction_rules
